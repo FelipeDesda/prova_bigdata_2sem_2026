@@ -1,0 +1,19 @@
+digraph G {
+  rankdir=LR;
+  node [shape=box, style="rounded"];
+  origem [label="Gerador\nJSONL/Parquet"];
+  local [label="Container local\nPython/Spark"];
+  word [label="Estagios e Pipeline"];
+  api [label="API HTTP\nThreadingHTTPServer"];
+  raw [label="S3 raw/\norigem imutavel"];
+  glue [label="AWS Glue 4.0\nsilver + gold"];
+  quarantine [label="S3 quarantine/\nrejeicoes"];
+  catalog [label="Glue Data Catalog"];
+  athena [label="Athena"];
+
+  origem -> local -> word -> api;
+  origem -> raw -> glue;
+  glue -> quarantine [dir=both];
+  glue -> catalog;
+  catalog -> athena;
+}

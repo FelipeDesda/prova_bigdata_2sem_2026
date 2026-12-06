@@ -1,0 +1,9 @@
+digraph G {
+  rankdir=LR;
+  node [shape=box, style="rounded"];
+  reviews [label="Reviews texto"];
+  lex [label="Lexico positivo/negativo"];
+  classe [label="pos/neu/neg"];
+  rating [label="Comparar com rating"];
+  reviews -> lex -> classe -> rating;
+}

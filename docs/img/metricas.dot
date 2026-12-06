@@ -1,0 +1,9 @@
+digraph G {
+  rankdir=LR;
+  node [shape=box, style="rounded"];
+  consumo [label="Eventos de compra"];
+  categoria [label="Agregar por categoria"];
+  barras [label="Barras horizontais\nTop categorias"];
+  titulo [label="Comparar receita\npor categoria"];
+  consumo -> categoria -> barras -> titulo;
+}
