@@ -1,6 +1,6 @@
 # Relatorio de uso de IA
 
-Usei IA para converter o enunciado em codigo inicial, testes, Terraform e
+Usei IA para me ajudar a converter o enunciado em codigo inicial, testes, Terraform e
 documentacao. Fizeram parte do pedido os 11 estagios, Docker, API, job Glue,
 infraestrutura e documentos. Nenhuma credencial ou segredo foi fornecido a um
 servico externo pela execucao.
